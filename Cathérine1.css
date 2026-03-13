@@ -1,0 +1,42 @@
+body{
+    color: black;
+}
+#par{
+    color: red;
+    border-style: solid;
+    border: 5px black;
+    border-width: 1px;
+    border-color: #000;
+}
+#pour{
+    color: darkgreen;
+}
+#A{
+    border: 5px;
+    border-style: double;
+}
+.ol{
+    border: 2px  black;
+    border-left: thick;
+    color: rgb(83, 174, 27);
+    font-size: 5px;
+    border-color: black;
+}
+#B{
+    color: rgb(44, 148, 23);
+    border: 5px;
+}
+#ab{
+    color: rgba(255, 238, 0, 0.941);
+}
+#tr{
+    border: 5px;
+    color: chocolate;
+}
+.li{
+    width: 450px;
+    margin: auto;
+    border: 1px solid black;  text-align: justify;
+    padding: 25px; margin-bottom: 20px;
+
+}
